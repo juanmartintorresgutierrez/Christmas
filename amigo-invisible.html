@@ -1,0 +1,331 @@
+<html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎄 Amigo Invisible Familia Torres Yagüe 2026</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --rojo: #b71c1c;
+      --rojo-oscuro: #7f0000;
+      --verde: #1b5e20;
+      --dorado: #fbc02d;
+      --crema: #fffdf7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #1b4332 0%, #081c15 100%);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Animación de nieve */
+    .snow-container {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .snowflake {
+      position: absolute;
+      top: -10px;
+      color: white;
+      user-select: none;
+      animation: fall linear infinite;
+      opacity: 0.8;
+    }
+    @keyframes fall {
+      to { transform: translateY(105vh) rotate(360deg); }
+    }
+
+    /* Tarjeta principal */
+    .card {
+      background: var(--crema);
+      border: 4px solid var(--dorado);
+      border-radius: 24px;
+      padding: 2.5rem 2rem;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 25px rgba(251, 192, 45, 0.3);
+      position: relative;
+      z-index: 2;
+    }
+
+    .badge {
+      background: var(--rojo);
+      color: white;
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      box-shadow: 0 4px 10px rgba(183, 28, 28, 0.3);
+    }
+
+    h1 {
+      font-family: 'Mountains of Christmas', cursive;
+      font-size: 2.8rem;
+      color: var(--rojo);
+      margin: 5px 0 10px;
+      line-height: 1.1;
+      text-shadow: 1px 1px 0px var(--dorado);
+    }
+
+    p.subtitle {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      font-weight: 600;
+      color: var(--verde);
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+
+    select, input {
+      width: 100%;
+      padding: 14px;
+      border: 2px solid #dcdcdc;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-family: inherit;
+      margin-bottom: 18px;
+      background: white;
+      transition: border-color 0.3s;
+    }
+
+    select:focus, input:focus {
+      outline: none;
+      border-color: var(--verde);
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--rojo) 0%, var(--rojo-oscuro) 100%);
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(183, 28, 28, 0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(183, 28, 28, 0.45);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    .error {
+      color: var(--rojo);
+      background: #ffebee;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      display: none;
+      font-weight: 600;
+    }
+
+    /* Caja de resultado */
+    .gift-box {
+      background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+      border: 3px dashed var(--rojo);
+      border-radius: 18px;
+      padding: 25px 15px;
+      margin: 20px 0;
+      animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.7); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .gift-icon {
+      font-size: 3.5rem;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .target-name {
+      font-family: 'Mountains of Christmas', cursive;
+      font-size: 2.8rem;
+      color: var(--verde);
+      font-weight: 700;
+      margin: 5px 0;
+    }
+
+    .btn-secondary {
+      background: var(--verde);
+      box-shadow: 0 6px 15px rgba(27, 94, 32, 0.3);
+      margin-top: 10px;
+      font-size: 0.95rem;
+      padding: 12px;
+    }
+
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+  <div class="snow-container" id="snow"><div class="snowflake" style="left: 34.04475vw; font-size: 22.702195px; animation-duration: 8.241176s; animation-delay: 0.241246s;">•</div><div class="snowflake" style="left: 44.056963vw; font-size: 15.282542px; animation-duration: 9.901061s; animation-delay: 0.898817s;">•</div><div class="snowflake" style="left: 52.798051vw; font-size: 12.956631px; animation-duration: 5.493136s; animation-delay: 3.21485s;">•</div><div class="snowflake" style="left: 53.432208vw; font-size: 22.038835px; animation-duration: 9.580578s; animation-delay: 0.987139s;">•</div><div class="snowflake" style="left: 90.032562vw; font-size: 17.702772px; animation-duration: 5.538227s; animation-delay: 0.62576s;">❄</div><div class="snowflake" style="left: 99.008741vw; font-size: 17.194436px; animation-duration: 6.433208s; animation-delay: 4.976111s;">❆</div><div class="snowflake" style="left: 47.153587vw; font-size: 21.308437px; animation-duration: 9.670702s; animation-delay: 3.132911s;">❆</div><div class="snowflake" style="left: 77.570519vw; font-size: 22.902366px; animation-duration: 9.513709s; animation-delay: 3.39868s;">❆</div><div class="snowflake" style="left: 62.451356vw; font-size: 23.13759px; animation-duration: 8.21081s; animation-delay: 3.350665s;">❅</div><div class="snowflake" style="left: 99.668664vw; font-size: 14.125814px; animation-duration: 9.283566s; animation-delay: 3.464745s;">❅</div><div class="snowflake" style="left: 28.379861vw; font-size: 22.297553px; animation-duration: 9.213327s; animation-delay: 1.233437s;">❅</div><div class="snowflake" style="left: 76.365052vw; font-size: 20.426035px; animation-duration: 5.516367s; animation-delay: 1.898533s;">•</div><div class="snowflake" style="left: 50.999621vw; font-size: 22.555685px; animation-duration: 5.499154s; animation-delay: 1.041232s;">❆</div><div class="snowflake" style="left: 83.760439vw; font-size: 20.117371px; animation-duration: 8.548261s; animation-delay: 4.204176s;">❄</div><div class="snowflake" style="left: 34.046223vw; font-size: 11.728338px; animation-duration: 8.487974s; animation-delay: 4.832965s;">❅</div><div class="snowflake" style="left: 68.544286vw; font-size: 18.234987px; animation-duration: 6.87257s; animation-delay: 1.644804s;">❄</div><div class="snowflake" style="left: 84.193121vw; font-size: 12.832442px; animation-duration: 6.246862s; animation-delay: 3.497039s;">❅</div><div class="snowflake" style="left: 63.916971vw; font-size: 13.521662px; animation-duration: 7.194329s; animation-delay: 4.286729s;">•</div><div class="snowflake" style="left: 0.885391vw; font-size: 18.266334px; animation-duration: 7.717261s; animation-delay: 0.962231s;">•</div><div class="snowflake" style="left: 17.591281vw; font-size: 21.494863px; animation-duration: 6.014636s; animation-delay: 1.221582s;">❆</div><div class="snowflake" style="left: 61.510625vw; font-size: 17.453137px; animation-duration: 8.180614s; animation-delay: 2.637496s;">❄</div><div class="snowflake" style="left: 28.398326vw; font-size: 19.409881px; animation-duration: 5.733416s; animation-delay: 1.631829s;">❆</div><div class="snowflake" style="left: 5.835042vw; font-size: 20.27742px; animation-duration: 6.759497s; animation-delay: 1.586253s;">❄</div><div class="snowflake" style="left: 31.218067vw; font-size: 20.288965px; animation-duration: 8.419967s; animation-delay: 2.69233s;">•</div><div class="snowflake" style="left: 42.921422vw; font-size: 16.553192px; animation-duration: 6.155114s; animation-delay: 1.095114s;">❅</div><div class="snowflake" style="left: 46.112102vw; font-size: 10.52661px; animation-duration: 5.393008s; animation-delay: 3.917195s;">•</div><div class="snowflake" style="left: 66.459472vw; font-size: 15.246945px; animation-duration: 9.321712s; animation-delay: 1.483844s;">❅</div><div class="snowflake" style="left: 43.58599vw; font-size: 20.900204px; animation-duration: 8.651169s; animation-delay: 2.857862s;">❅</div><div class="snowflake" style="left: 49.6389vw; font-size: 19.065717px; animation-duration: 9.485183s; animation-delay: 4.58735s;">•</div><div class="snowflake" style="left: 58.190659vw; font-size: 12.957462px; animation-duration: 9.685084s; animation-delay: 0.830068s;">•</div><div class="snowflake" style="left: 13.175295vw; font-size: 11.259695px; animation-duration: 8.898617s; animation-delay: 3.349182s;">•</div><div class="snowflake" style="left: 56.920695vw; font-size: 20.600305px; animation-duration: 8.732188s; animation-delay: 2.359466s;">❆</div><div class="snowflake" style="left: 48.19017vw; font-size: 10.729047px; animation-duration: 5.14116s; animation-delay: 0.89342s;">❆</div><div class="snowflake" style="left: 9.306633vw; font-size: 12.944627px; animation-duration: 5.480051s; animation-delay: 3.364968s;">•</div><div class="snowflake" style="left: 65.633079vw; font-size: 16.348995px; animation-duration: 6.162211s; animation-delay: 1.824901s;">❄</div></div>
+
+  <div class="card">
+    <div class="badge">✨ Familia Torres Yagüe ✨</div>
+    <h1>Amigo Invisible 2026</h1>
+
+    <!-- PANTALLA DE LOGIN -->
+    <div id="login-view">
+      <p class="subtitle">Selecciona tu nombre y escribe tu clave secreta para descubrir a quién regalas.</p>
+
+      <div id="error-msg" class="error">❌ Clave incorrecta. Inténtalo de nuevo.</div>
+
+      <label for="usuario">¿Quién eres?</label>
+      <select id="usuario">
+        <option value="" disabled="" selected="">Elige tu nombre...</option>
+        <option value="Lucia">👧 Lucía</option>
+        <option value="Abuelo">👴 Yayo</option>
+        <option value="Eva">👩 Eva</option>
+        <option value="Juanma">👨 Juanma</option>
+      </select>
+
+      <label for="password">Tu contraseña (4 dígitos)</label>
+      <input type="password" id="password" inputmode="numeric" maxlength="4" placeholder="••••">
+
+      <button onclick="entrar()">🎁 Abrir mi Amigo Invisible</button>
+    </div>
+
+    <!-- PANTALLA DE RESULTADO -->
+    <div id="result-view" class="hidden">
+      <p class="subtitle" style="margin-bottom: 10px;">¡Hola <strong id="saludo-nombre"></strong>! 🎄<br>Este año te ha tocado regalar a:</p>
+
+      <div class="gift-box">
+        <span class="gift-icon">🎅🎁</span>
+        <div class="target-name" id="resultado-nombre"></div>
+      </div>
+
+      <p style="font-size: 0.85rem; color: #666;">🤫 ¡Recuerda mantenerlo en secreto hasta el día de regalos!</p>
+      <button class="btn-secondary" onclick="cerrarSesion()">🔒 Cerrar y ocultar</button>
+    </div>
+  </div>
+
+  <script>
+    // 1. Usuarios y contraseñas
+    const USUARIOS = {
+      "Lucia": "2016",
+      "Abuelo": "1952",
+      "Eva": "1980",
+      "Juanma": "1981"
+    };
+
+    // 2. Generar sorteo aleatorio pero fijo (cambia este número si quieres rehacer el sorteo)
+    const SEMILLA_SORTEO = 202612;
+
+    function generarAsignaciones(semilla) {
+      const nombres = Object.keys(USUARIOS);
+      let s = semilla;
+      const random = () => {
+        s = Math.sin(s) * 10000;
+        return s - Math.floor(s);
+      };
+
+      let receptores = [...nombres];
+      let valido = false;
+
+      while (!valido) {
+        for (let i = receptores.length - 1; i > 0; i--) {
+          const j = Math.floor(random() * (i + 1));
+          [receptores[i], receptores[j]] = [receptores[j], receptores[i]];
+        }
+        // Nadie puede regalarse a sí mismo
+        valido = nombres.every((nombre, index) => nombre !== receptores[index]);
+      }
+
+      const mapa = {};
+      nombres.forEach((nombre, i) => {
+        mapa[nombre] = receptores[i];
+      });
+      return mapa;
+    }
+
+    const ASIGNACIONES = generarAsignaciones(SEMILLA_SORTEO);
+
+    // 3. Lógica de acceso
+    function entrar() {
+      const user = document.getElementById('usuario').value;
+      const pass = document.getElementById('password').value.trim();
+      const errorBox = document.getElementById('error-msg');
+
+      if (!user) {
+        errorBox.textContent = "⚠️ Por favor, selecciona tu nombre.";
+        errorBox.style.display = "block";
+        return;
+      }
+
+      if (USUARIOS[user] === pass) {
+        errorBox.style.display = "none";
+        document.getElementById('saludo-nombre').textContent = user === "Lucia" ? "Lucía" : user;
+        const elegido = ASIGNACIONES[user];
+        document.getElementById('resultado-nombre').textContent = elegido === "Lucia" ? "Lucía" : elegido;
+
+        document.getElementById('login-view').classList.add('hidden');
+        document.getElementById('result-view').classList.remove('hidden');
+      } else {
+        errorBox.textContent = "❌ Contraseña incorrecta. Prueba otra vez.";
+        errorBox.style.display = "block";
+      }
+    }
+
+    function cerrarSesion() {
+      document.getElementById('password').value = "";
+      document.getElementById('usuario').value = "";
+      document.getElementById('result-view').classList.add('hidden');
+      document.getElementById('login-view').classList.remove('hidden');
+    }
+
+    // Permitir pulsar Enter en la contraseña
+    document.getElementById('password').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') entrar();
+    });
+
+    // 4. Crear copos de nieve visuales
+    const snowContainer = document.getElementById('snow');
+    const copos = ['❄', '❅', '❆', '•'];
+    for (let i = 0; i < 35; i++) {
+      const flake = document.createElement('div');
+      flake.className = 'snowflake';
+      flake.textContent = copos[Math.floor(Math.random() * copos.length)];
+      flake.style.left = Math.random() * 100 + 'vw';
+      flake.style.fontSize = (Math.random() * 14 + 10) + 'px';
+      flake.style.animationDuration = (Math.random() * 5 + 5) + 's';
+      flake.style.animationDelay = (Math.random() * 5) + 's';
+      snowContainer.appendChild(flake);
+    }
+  </script>
+
+
+</body></html>
